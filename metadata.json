@@ -1,0 +1,6 @@
+{
+  "name": "FF Gaming Panel",
+  "description": "Professional Free Fire gaming panel for Android with a stylish blue and black interface, ESP/Aim Lock demos, sensitivity optimizer, HUD layouts, practice arena, and complete Android Studio Kotlin project generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
